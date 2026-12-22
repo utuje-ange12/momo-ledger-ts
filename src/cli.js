@@ -1,7 +1,7 @@
 import { loadLedger, saveLedger } from "./storage.js";
 import { addTransaction } from "./ledger.js";
 import { totalsByType, totalsByMonth, topContacts } from "./summary.js";
-import { formatMoney, formatDate } from "./format.js";
+import { formatMoney, formatDate } from "./format.ts";
 
 const FILE = "data/transactions.json";
 const [command, type, amount, who] = process.argv.slice(2);

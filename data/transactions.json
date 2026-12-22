@@ -1,0 +1,5 @@
+{ "owner": "me", "balance": 40000, "transactions": [
+  { "id": "1", "type": "receive", "amount": 50000, "fee": 0, "date": "2026-11-02T09:00:00.000Z", "contact": "Aline" },
+  { "id": "2", "type": "send", "amount": 8900, "fee": 100, "date": "2026-11-15T12:30:00.000Z", "contact": "Eric" },
+  { "id": "3", "type": "airtime", "amount": 980, "fee": 20, "date": "2026-12-01T08:00:00.000Z", "phone": "0780000000" }
+] }

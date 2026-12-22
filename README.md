@@ -8,7 +8,7 @@ A small Node.js command-line app that records mobile money transactions
 
 
 
-Author: UTUJE ANGE FIDELE (working individually)
+Author: UTUJE ANGE FIDELE 
 
 
 

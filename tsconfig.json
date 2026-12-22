@@ -10,9 +10,7 @@
       "node"
     ],
     "allowImportingTsExtensions": true,
-    "verbatimModuleSyntax": true,
-    "allowJs": true,
-    "checkJs": true
+    "verbatimModuleSyntax": true
   },
   "include": [
     "src"
